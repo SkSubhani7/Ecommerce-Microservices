@@ -131,39 +131,7 @@ cd Ecommerce-Microservices
 
 ---
 
-## 👨‍💻 Author
 
-**Your Name**
-GitHub: [https://github.com/SkSubhani7](https://github.com/SkSubhani7)
-
----
-
-## ⭐ Support
-
-If you like this project, please give it a ⭐ on GitHub!
-
-````
-
----
-
-## 🔥 Important (Why this will NOT show JavaScript)
-
-✔ No `javascript` or `js` code fences  
-✔ Clean Markdown structure  
-✔ Proper headings (`#`, `##`)  
-✔ Only safe code blocks (`bash`, plain text)  
-✔ No extra quotes or broken formatting  
-
----
-
-## 🚀 After adding this
-
-Run:
-
-```bash
-git add README.md
-git commit -m "Add professional README"
-git push
 ````
 
 ---
